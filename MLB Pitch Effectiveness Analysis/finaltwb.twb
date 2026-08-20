@@ -1,0 +1,779 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0206.0336                               -->
+<workbook original-version='18.1' source-build='2025.3.3 (20253.26.0206.0336)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='statcast_ap25_with_run_value' inline='true' name='federated.09af6b912l2g7711qyza60o18luu' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='statcast_ap25_with_run_value' name='textscan.1h6leax12yx2e21dytfgd1npdbsc'>
+            <connection class='textscan' directory='C:/Users/zacha/School/DATA 5400/Final' filename='statcast_ap25_with_run_value.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1h6leax12yx2e21dytfgd1npdbsc' name='statcast_ap25_with_run_value.csv' table='[statcast_ap25_with_run_value#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='pitch_type' ordinal='0' />
+            <column datatype='date' name='game_date' ordinal='1' />
+            <column datatype='real' name='release_speed' ordinal='2' />
+            <column datatype='string' name='player_name' ordinal='3' />
+            <column datatype='integer' name='pitcher' ordinal='4' />
+            <column datatype='string' name='events' ordinal='5' />
+            <column datatype='string' name='game_type' ordinal='6' />
+            <column datatype='integer' name='balls' ordinal='7' />
+            <column datatype='integer' name='strikes' ordinal='8' />
+            <column datatype='string' name='stand' ordinal='9' />
+            <column datatype='string' name='p_throws' ordinal='10' />
+            <column datatype='string' name='type' ordinal='11' />
+            <column datatype='real' name='plate_x' ordinal='12' />
+            <column datatype='real' name='plate_z' ordinal='13' />
+            <column datatype='integer' name='release_spin_rate' ordinal='14' />
+            <column datatype='real' name='estimated_ba_using_speedangle' ordinal='15' />
+            <column datatype='real' name='estimated_woba_using_speedangle' ordinal='16' />
+            <column datatype='string' name='pitch_name' ordinal='17' />
+            <column datatype='real' name='estimated_slg_using_speedangle' ordinal='18' />
+            <column datatype='integer' name='n_priorpa_thisgame_player_at_bat' ordinal='19' />
+            <column datatype='real' name='api_break_z_with_gravity' ordinal='20' />
+            <column datatype='real' name='api_break_x_arm' ordinal='21' />
+            <column datatype='real' name='api_break_x_batter_in' ordinal='22' />
+            <column datatype='string' name='count' ordinal='23' />
+            <column datatype='real' name='count_woba' ordinal='24' />
+            <column datatype='string' name='pitch_result' ordinal='25' />
+            <column datatype='real' name='run_value_change' ordinal='26' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pitch_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[pitch_type]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>pitch_type</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>game_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[game_date]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>game_date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>release_speed</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[release_speed]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>release_speed</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>player_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[player_name]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>player_name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pitcher</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[pitcher]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>pitcher</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>events</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[events]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>events</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>game_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[game_type]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>game_type</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>balls</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[balls]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>balls</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>strikes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[strikes]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>strikes</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stand</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[stand]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>stand</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>p_throws</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[p_throws]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>p_throws</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[type]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>type</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>plate_x</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[plate_x]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>plate_x</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>plate_z</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[plate_z]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>plate_z</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>release_spin_rate</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[release_spin_rate]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>release_spin_rate</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>estimated_ba_using_speedangle</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[estimated_ba_using_speedangle]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>estimated_ba_using_speedangle</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>estimated_woba_using_speedangle</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[estimated_woba_using_speedangle]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>estimated_woba_using_speedangle</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pitch_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[pitch_name]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>pitch_name</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>estimated_slg_using_speedangle</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[estimated_slg_using_speedangle]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>estimated_slg_using_speedangle</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_priorpa_thisgame_player_at_bat</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n_priorpa_thisgame_player_at_bat]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>n_priorpa_thisgame_player_at_bat</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>api_break_z_with_gravity</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[api_break_z_with_gravity]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>api_break_z_with_gravity</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>api_break_x_arm</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[api_break_x_arm]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>api_break_x_arm</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>api_break_x_batter_in</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[api_break_x_batter_in]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>api_break_x_batter_in</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>count</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[count]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>count</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>count_woba</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[count_woba]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>count_woba</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pitch_result</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[pitch_result]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>pitch_result</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>run_value_change</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[run_value_change]</local-name>
+            <parent-name>[statcast_ap25_with_run_value.csv]</parent-name>
+            <remote-alias>run_value_change</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='statcast_ap25_with_run_value.csv' datatype='table' name='[__tableau_internal_object_id__].[statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489]' role='measure' type='quantitative' />
+      <column caption='Api Break X Arm' datatype='real' name='[api_break_x_arm]' role='measure' type='quantitative' />
+      <column caption='Api Break X Batter In' datatype='real' name='[api_break_x_batter_in]' role='measure' type='quantitative' />
+      <column caption='Api Break Z With Gravity' datatype='real' name='[api_break_z_with_gravity]' role='measure' type='quantitative' />
+      <column caption='Balls' datatype='integer' name='[balls]' role='measure' type='quantitative' />
+      <column caption='Count' datatype='string' name='[count]' role='dimension' type='nominal' />
+      <column caption='Count Woba' datatype='real' name='[count_woba]' role='measure' type='quantitative' />
+      <column caption='Estimated Ba Using Speedangle' datatype='real' name='[estimated_ba_using_speedangle]' role='measure' type='quantitative' />
+      <column caption='Estimated Slg Using Speedangle' datatype='real' name='[estimated_slg_using_speedangle]' role='measure' type='quantitative' />
+      <column caption='Estimated Woba Using Speedangle' datatype='real' name='[estimated_woba_using_speedangle]' role='measure' type='quantitative' />
+      <column caption='Events' datatype='string' name='[events]' role='dimension' type='nominal' />
+      <column caption='Game Date' datatype='date' name='[game_date]' role='dimension' type='ordinal' />
+      <column caption='Game Type' datatype='string' name='[game_type]' role='dimension' type='nominal' />
+      <column caption='N Priorpa Thisgame Player At Bat' datatype='integer' name='[n_priorpa_thisgame_player_at_bat]' role='measure' type='quantitative' />
+      <column caption='P Throws' datatype='string' name='[p_throws]' role='dimension' type='nominal' />
+      <column caption='Pitch Name' datatype='string' name='[pitch_name]' role='dimension' type='nominal' />
+      <column caption='Pitch Result' datatype='string' name='[pitch_result]' role='dimension' type='nominal' />
+      <column caption='Pitch Type' datatype='string' name='[pitch_type]' role='dimension' type='nominal' />
+      <column caption='Pitcher' datatype='integer' name='[pitcher]' role='measure' type='quantitative' />
+      <column caption='Plate X' datatype='real' name='[plate_x]' role='measure' type='quantitative' />
+      <column caption='Plate Z' datatype='real' name='[plate_z]' role='measure' type='quantitative' />
+      <column caption='Player Name' datatype='string' name='[player_name]' role='dimension' type='nominal' />
+      <column caption='Release Speed' datatype='real' name='[release_speed]' role='measure' type='quantitative' />
+      <column caption='Release Spin Rate' datatype='integer' name='[release_spin_rate]' role='measure' type='quantitative' />
+      <column caption='Run Value Change' datatype='real' name='[run_value_change]' role='measure' type='quantitative' />
+      <column caption='Stand' datatype='string' name='[stand]' role='dimension' type='nominal' />
+      <column caption='Strikes' datatype='integer' name='[strikes]' role='measure' type='quantitative' />
+      <column caption='Type' datatype='string' name='[type]' role='dimension' type='nominal' />
+      <column-instance column='[run_value_change]' derivation='Avg' name='[avg:run_value_change:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[pitch_name]' derivation='Count' name='[cnt:pitch_name:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[api_break_x_arm]' derivation='Sum' name='[sum:api_break_x_arm:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[run_value_change]' derivation='Sum' name='[sum:run_value_change:qk]' pivot='key' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.09af6b912l2g7711qyza60o18luu].[sum:api_break_x_arm:qk]&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;[federated.09af6b912l2g7711qyza60o18luu].[sum:run_value_change:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]:1&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.09af6b912l2g7711qyza60o18luu].[cnt:pitch_name:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='statcast_ap25_with_run_value.csv' id='statcast_ap25_with_run_value.csv_D8547A68CAAD4A1DA6657B946622C489'>
+            <properties context=''>
+              <relation connection='textscan.1h6leax12yx2e21dytfgd1npdbsc' name='statcast_ap25_with_run_value.csv' table='[statcast_ap25_with_run_value#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='pitch_type' ordinal='0' />
+                  <column datatype='date' name='game_date' ordinal='1' />
+                  <column datatype='real' name='release_speed' ordinal='2' />
+                  <column datatype='string' name='player_name' ordinal='3' />
+                  <column datatype='integer' name='pitcher' ordinal='4' />
+                  <column datatype='string' name='events' ordinal='5' />
+                  <column datatype='string' name='game_type' ordinal='6' />
+                  <column datatype='integer' name='balls' ordinal='7' />
+                  <column datatype='integer' name='strikes' ordinal='8' />
+                  <column datatype='string' name='stand' ordinal='9' />
+                  <column datatype='string' name='p_throws' ordinal='10' />
+                  <column datatype='string' name='type' ordinal='11' />
+                  <column datatype='real' name='plate_x' ordinal='12' />
+                  <column datatype='real' name='plate_z' ordinal='13' />
+                  <column datatype='integer' name='release_spin_rate' ordinal='14' />
+                  <column datatype='real' name='estimated_ba_using_speedangle' ordinal='15' />
+                  <column datatype='real' name='estimated_woba_using_speedangle' ordinal='16' />
+                  <column datatype='string' name='pitch_name' ordinal='17' />
+                  <column datatype='real' name='estimated_slg_using_speedangle' ordinal='18' />
+                  <column datatype='integer' name='n_priorpa_thisgame_player_at_bat' ordinal='19' />
+                  <column datatype='real' name='api_break_z_with_gravity' ordinal='20' />
+                  <column datatype='real' name='api_break_x_arm' ordinal='21' />
+                  <column datatype='real' name='api_break_x_batter_in' ordinal='22' />
+                  <column datatype='string' name='count' ordinal='23' />
+                  <column datatype='real' name='count_woba' ordinal='24' />
+                  <column datatype='string' name='pitch_result' ordinal='25' />
+                  <column datatype='real' name='run_value_change' ordinal='26' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Run Value By Pitch Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='24'>Run Value By Pitch Type</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='statcast_ap25_with_run_value' name='federated.09af6b912l2g7711qyza60o18luu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.09af6b912l2g7711qyza60o18luu'>
+            <column-instance column='[run_value_change]' derivation='Avg' name='[avg:run_value_change:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[pitch_type]' derivation='Count' name='[cnt:pitch_type:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[pitch_name]' derivation='None' name='[none:pitch_name:nk]' pivot='key' type='nominal' />
+            <column caption='Pitch Name' datatype='string' name='[pitch_name]' role='dimension' type='nominal' />
+            <column caption='Pitch Type' datatype='string' name='[pitch_type]' role='dimension' type='nominal' />
+            <column caption='Run Value Change' datatype='real' name='[run_value_change]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.09af6b912l2g7711qyza60o18luu].[cnt:pitch_type:qk]' included-values='in-range'>
+            <min>20000</min>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.09af6b912l2g7711qyza60o18luu].[none:pitch_name:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.09af6b912l2g7711qyza60o18luu].[cnt:pitch_type:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' field-type='quantitative' max='-0.03' min='-0.05' range-type='fixed' reverse='true' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' scope='rows' value='Change in Expected Runs' />
+            <format attr='display' class='0' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' scope='rows' value='true' />
+            <format attr='auto-subtitle' class='0' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' scope='rows' value='true' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.09af6b912l2g7711qyza60o18luu].[none:pitch_name:nk]' value='102' />
+            <format attr='text-format' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' value='n#,##0.000;-#,##0.000' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.09af6b912l2g7711qyza60o18luu].[none:pitch_name:nk]' value='true' />
+            <format attr='text-format' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' value='n#,##0.000;-#,##0.000' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' center='-0.042' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' num-steps='3' palette='red_blue_diverging_10_0' reverse='true' type='interpolated' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='font-size' field='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' value='9' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='5' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.6041989326477051' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]</rows>
+        <cols>[federated.09af6b912l2g7711qyza60o18luu].[none:pitch_name:nk]</cols>
+      </table>
+      <simple-id uuid='{016EDD08-86AD-4FB3-92E3-C74713F52503}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Run Value By Pitch Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.09af6b912l2g7711qyza60o18luu].[avg:run_value_change:qk]</field>
+            <field>[federated.09af6b912l2g7711qyza60o18luu].[none:count:nk]</field>
+            <field>[federated.09af6b912l2g7711qyza60o18luu].[none:pitch_name:nk]</field>
+            <field>[federated.09af6b912l2g7711qyza60o18luu].[none:pitch_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F73137F7-435F-4AB2-BA5A-93622C4E4C0A}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Run Value By Pitch Type' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
