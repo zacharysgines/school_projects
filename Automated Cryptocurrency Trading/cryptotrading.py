@@ -1,5 +1,5 @@
-api_key = 'PKOOIPO3M4O7RKE7PC4KKPQQAI'
-secret_key = '7pr9gAAuRuxkW32CAkzRY9sGikyfRvs2BPwvzousr3oK'
+api_key = ''
+secret_key = ''
 
 import requests
 from alpaca.trading.client import TradingClient
